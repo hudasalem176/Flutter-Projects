@@ -6,9 +6,24 @@ class ProfileScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const Center(
-      child: Text(
-        'صفحة الحساب',
-        style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Icon(Icons.account_circle, size: 80, color: Colors.purple),
+          SizedBox(height: 10),
+          Text(
+            'صفحة الحساب الشخصي',
+            style: TextStyle(
+              fontSize: 24,
+              fontWeight: FontWeight.bold,
+              color: Colors.black54,
+            ),
+          ),
+          Text(
+            'هنا تظهر معلومات المستخدم وتفاصيل حسابه.',
+            style: TextStyle(fontSize: 16, color: Colors.black45),
+          ),
+        ],
       ),
     );
   }
